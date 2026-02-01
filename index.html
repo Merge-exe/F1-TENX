@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Team tenX | Formula Ethara</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff1e00, #111);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .logo {
+      max-width: 180px;
+      margin-bottom: 10px;
+    }
+
+    .tagline-main {
+      font-weight: 800;
+      color: white;
+      letter-spacing: 1.5px;
+      font-size: 1.1rem;
+    }
+
+    .tagline-sub {
+      margin-top: 4px;
+      font-weight: bold;
+      color: #ff1e00;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    nav button:hover {
+      color: #ff1e00;
+    }
+
+    section {
+      display: none;
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #ff1e00;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="tenx-logo.png" alt="Team tenX Logo" class="logo">
+
+  <div class="tagline-main">
+    FROM THE REAR TO THE FRONT OF THE PACK
+  </div>
+  <div class="tagline-sub">
+    IN RELENTLESS PURSUIT OF VICTORY
+  </div>
+</header>
+
+<nav>
+  <button onclick="showSection('home')">Home</button>
+  <button onclick="showSection('team')">Team Roles</button>
+  <button onclick="showSection('identity')">Our Identity</button>
+  <button onclick="showSection('car')">Our Car</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+  <h2>Welcome</h2>
+  <p class="center">
+    Team tenX is a student racing team competing in the UAE Formula Ethara
+    (F1 in Schools). Our mission is to design, manufacture, and race a
+    high-performance model car while demonstrating innovation, teamwork,
+    and engineering excellence.
+  </p>
+</section>
+
+<!-- TEAM ROLES -->
+<section id="team">
+  <h2>Team Roles</h2>
+
+  <div class="card"><strong>Chinmay Butola</strong> – Team Manager</div>
+  <div class="card"><strong>Ibrahim Faza</strong> – Designer</div>
+  <div class="card"><strong>Zooni Amelia</strong> – Graphic Designer</div>
+  <div class="card"><strong>Areeb Rahman</strong> – Marketing & Sponsorship Manager</div>
+  <div class="card"><strong>Joshua Gomez</strong> – Resource Manager</div>
+  <div class="card"><strong>Nishita Adimulam</strong> – Manufacturing Engineer</div>
+</section>
+
+<!-- OUR IDENTITY -->
+<section id="identity">
+  <h2>Our Identity</h2>
+
+  <div class="card center">
+    <img src="tenx-logo.png" alt="Team tenX Logo" style="max-width:200px; margin-bottom:15px;">
+    <p>
+      The TenX logo and name symbolizes speed, precision, and ambition.
+      Its bold design and racing-inspired elements reflect the team's
+      drive to dominate the track and push beyond limits.
+    </p>
+    <p>
+      Our logo was designed by our designer and graphic designer, in Canva.
+    </p>
+  </div>
+
+  <h3 class="center" style="color:#ff1e00;">Our Sponsors</h3>
+
+  <div class="grid">
+    <img src="sponsor1.png" alt="Sponsor 1">
+    <img src="sponsor2.png" alt="Sponsor 2">
+  </div>
+</section>
+
+<!-- OUR CAR -->
+<section id="car">
+  <h2>Our Car</h2>
+
+  <h3 style="color:#ff1e00;">Orthographic Views</h3>
+  <div class="grid">
+    <img src="car-front.png" alt="Front View">
+    <img src="car-back.png" alt="Back View">
+    <img src="car-side.png" alt="Side View">
+    <img src="car-top.png" alt="Top View">
+  </div>
+
+  <h3 style="color:#ff1e00; margin-top:40px;">Science Behind Our Car</h3>
+
+  <div class="card">
+    <strong>1. Material Optimization & Mass Reduction</strong>
+    <p>
+      Materials like balsa or polyurethane are chosen for their low density
+      and ease of machining.
+    </p>
+    <p>
+      Newton’s Second Law (F = ma): A lighter car accelerates faster under
+      the same force from the CO₂ cartridge.
+    </p>
+  </div>
+
+  <div class="card">
+    <strong>2. Aerodynamics & Drag Minimization</strong>
+    <p>
+      Air resistance slows the car at high speeds.
+    </p>
+    <p>
+      Bernoulli’s Principle and fluid dynamics show that smoother shapes
+      reduce turbulence and pressure drag.
+    </p>
+    <p>
+      CAD and CFD tools are used to simulate and optimize airflow.
+    </p>
+  </div>
+
+  <h3 style="color:#ff1e00; margin-top:40px;">Our Experience</h3>
+
+  <div class="card">
+    <p>
+      We learnt a lot from this project. Working as a team improved our
+      communication, organization, and trust in each other.
+    </p>
+    <p>
+      Using CAD software and learning about aerodynamics helped us understand
+      how real F1 cars are designed. Testing and improving our car based on
+      results was both exciting and educational.
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Team tenX | Formula Ethara
+</footer>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll("section").forEach(section => {
+      section.classList.remove("active");
+    });
+    document.getElementById(id).classList.add("active");
+  }
+</script>
+
+</body>
+</html>
